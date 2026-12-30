@@ -1,0 +1,12 @@
+{
+  "name": "autopilot-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AutoPilot AI – Autonomous Computer Task Agent",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}
